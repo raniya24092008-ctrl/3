@@ -1,0 +1,9 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #f2f2f2; font-family: Arial, sans-serif; }
+.app { padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 16px #0002; text-align: center; }
+h1 { margin: 0 0 10px; font-size: 22px; }
+#board { display: grid; grid-template-columns: repeat(3, 70px); gap: 5px; justify-content: center; }
+.cell { width: 70px; height: 70px; font-size: 32px; font-weight: bold; cursor: pointer; }
+#status { font-size: 16px; margin: 12px 0; }
+body.dark { background: #1e1e1e; color: #eee; }
+body.dark .app { background: #2b2b2b; }
+body.dark button { background: #3a3a3a; color: #eee; border: 1px solid #555; }
